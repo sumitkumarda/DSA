@@ -1,3 +1,4 @@
+i = int(input("Enter starting number: "))
 n = int(input("Enter ending number: "))
 
 for num in range(i, n + 1):
