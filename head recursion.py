@@ -1,8 +1,7 @@
-def fun(n):
-    if n == 0:
+count = 0
+def fun():
+    if count == 4:
         return
-
-    print("Sumit")
-    fun(n - 1)
-
-fun(5)
+    print("sumit")
+    count += 1
+    fun()
