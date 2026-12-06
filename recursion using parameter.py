@@ -1,5 +1,5 @@
-def fun(15,4):
+def fun(x,n):
     if n == 0:
         return
-    print(15)
-    fun(15,4-1)
+    print(x)
+    fun(x,n-1)
