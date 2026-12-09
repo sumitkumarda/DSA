@@ -5,3 +5,6 @@ def fun(n, i=1):
     fun(n, i + 1)
 n = int(input("Enter n: "))
 fun(n)
+
+
+
