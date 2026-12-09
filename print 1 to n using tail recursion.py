@@ -1,4 +1,4 @@
- def fun(n, i=1):
+def fun(n, i=1):
     if i > n:
         return
     print(i)
