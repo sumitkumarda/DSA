@@ -1,7 +1,7 @@
-def fun(i,n):
-    if i >n:
+ def fun(n, i=1):
+    if i > n:
         return
-    fun(i+1,n)
     print(i)
-    n = int(input("enter n: "))
-    fun(1,n)
+    fun(n, i + 1)
+n = int(input("Enter n: "))
+fun(n)
