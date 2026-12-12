@@ -8,4 +8,5 @@ def ispalindrone(s):
         left += 1
         right -= 1
         return True
-    print(ispalindrome("nitin"))
+    print(ispalindrone("nitin"))
+ 
