@@ -8,3 +8,5 @@ elif units <= 300:
 else:
     bill = (100 * 2) + (100 * 3) + (100 * 5) + (units - 300) * 7
     print("the electricity bill = RS",bill)
+
+    
