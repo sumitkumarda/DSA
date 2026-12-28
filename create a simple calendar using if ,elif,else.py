@@ -1,14 +1,8 @@
-month = int(input("enter the month name(1 - 12): "))
-year = int(input("enter year:"))
+month = int(input("enter the month name(1 - 12): ")) 
 if month == 1:
     print("january - 31 days")
 elif month == 2:
-    if year % 400 == 0:
-        print("february - 29 days(leap year)")
-        if year % 100 == 0:
-            print("february - 28 days(not leap year)")
-            if year % 4 == 0:
-                print("february - 29 days(leap year)")
+    print("february - 28 days")
 elif month == 3:
     print("march - 31 days")
 elif month == 4:
