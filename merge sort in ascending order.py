@@ -24,8 +24,8 @@ def merge_sort(arr):
     mid = len(arr) // 2
     left = merge_sort(arr[:mid])
     right = merge_sort(arr[mid:])
-    return merge_array(left, right)
-arr = [38, 27, 43, 3, 9, 82, 10]
-print("Original Array:", arr)
+    return merge_array(left,right)
+arr = [56,34,78,54,89,34,67,89,23,45,67,89,76,36]
+print("original array:",arr)
 sorted_arr = merge_sort(arr)
-print("Ascending Order:", sorted_arr)
+print("ascending order:",sorted_arr)
