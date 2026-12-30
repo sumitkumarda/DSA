@@ -3,9 +3,9 @@ def partition(nums, low, high):
     i = low
     j = high
     while i < j:
-        while nums[i] <= pivot and i <= high - 1:
+        while nums[i] >= pivot and i <= high - 1:
             i += 1
-        while nums[j] > pivot and j >= low + 1:
+        while nums[j] < pivot and j >= low + 1:
             j -= 1
         if i < j:
             nums[i], nums[j] = nums[j], nums[i]
@@ -20,4 +20,3 @@ nums = [34, 45, 87, 32, 98, 63, 97, 42, 76]
 print("Before sorting:", nums)
 quick_sort(nums, 0, len(nums) - 1)
 print("After sorting:", nums)
-         
