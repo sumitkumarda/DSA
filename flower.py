@@ -1,5 +1,5 @@
 import turtle
-t = turtle.TURTLE()
+t = turtle.Turtle()
 s = turtle.screen()
 s.bgcolor("black")
 t.speed(0)
