@@ -1,6 +1,6 @@
 import turtle
 t = turtle.Turtle()
-s = turtle.screen()
+s = turtle.Screen()
 s.bgcolor("black")
 t.speed(0)
 t.pencolor("cyan")
